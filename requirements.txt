@@ -1,0 +1,5 @@
+arxiv
+requests
+python-dotenv
+docling
+langchain-text-splitters
